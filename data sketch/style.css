@@ -1,0 +1,14 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #f0f0f0; /* Light background behind your canvas */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Centers the canvas vertically on the page */
+  overflow: hidden;
+}
+
+canvas {
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1); /* Adds a nice soft shadow to your canvas */
+}
